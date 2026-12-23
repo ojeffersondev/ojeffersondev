@@ -9,6 +9,7 @@
 <p>
   <img src="./assets/icons/dart.svg" width="48" height="48" alt="Dart" />
   <img src="./assets/icons/flutter.svg" width="48" height="48" alt="Flutter" />
+  <img src="./assets/icons/jaspr.svg" width="48" height="48" alt="Jaspr" />
   <img src="./assets/icons/rust.svg" width="48" height="48" alt="Rust" />
   <img src="./assets/icons/dioxus.svg" width="48" height="48" alt="Dioxus" />
   <img src="./assets/icons/leptos.svg" width="48" height="48" alt="Leptos" />
