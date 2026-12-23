@@ -1,1 +1,1 @@
-Gmail and Discord marks: Simple Icons (https://github.com/simple-icons/simple-icons). The LinkedIn badge is text-only, matching the prior badge. All use custom SVG backgrounds and outlined lettering.
+The Gmail and Discord marks come from [Simple Icons](https://github.com/simple-icons/simple-icons). The LinkedIn mark comes from [Simple Icons 11.15.0](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/linkedin.svg). All three badges use custom SVG backgrounds and outlined lettering.

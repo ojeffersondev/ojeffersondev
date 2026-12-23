@@ -7,6 +7,7 @@ Todos os SVGs são locais. A moldura de 48×48 px foi criada para combinar com o
 | Dart | [Site oficial](https://github.com/dart-lang/site-www/blob/main/site/web/assets/img/logo/dart-192.svg) | Margens ajustadas |
 | Flutter | [Brand assets oficiais](https://github.com/flutter/website/blob/main/sites/www/content/brand/assets/flutter-brand-assets/icon_flutter/icon_flutter.svg) | Geometria vetorial e cores; sombra simplificada |
 | Jaspr | [Repositório oficial](https://github.com/schultek/jaspr/blob/main/assets/logo.svg) | Logo colorido original com margens ajustadas |
+| Serverpod | [Documentação oficial](https://github.com/serverpod/serverpod_docs/blob/main/static/img/logo-horizontal-dark.svg) | Símbolo extraído do logo horizontal com os degradês originais |
 | Go | [Site oficial](https://github.com/golang/website/blob/master/_content/images/go-logo-blue.svg) | Wordmark azul |
 | Rust | [Font Awesome](https://fontawesome.com/icons/rust?f=brands&s=solid) | Variante branca; fonte secundária |
 | Dioxus | [Repositório oficial](https://github.com/DioxusLabs/dioxus/blob/main/notes/splash-header-darkmode.svg) | Símbolo extraído; barras clareadas para contraste |
