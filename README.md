@@ -10,13 +10,14 @@
   <img src="./assets/icons/dart.svg" width="48" height="48" alt="Dart" />
   <img src="./assets/icons/flutter.svg" width="48" height="48" alt="Flutter" />
   <img src="./assets/icons/jaspr.svg" width="48" height="48" alt="Jaspr" />
-  <img src="./assets/icons/serverpod.svg" width="48" height="48" alt="Serverpod" />
+  <img src="./assets/icons/go.svg" width="48" height="48" alt="Go" />
+  <!-- <img src="./assets/icons/serverpod.svg" width="48" height="48" alt="Serverpod" /> -->
   <img src="./assets/icons/rust.svg" width="48" height="48" alt="Rust" />
   <img src="./assets/icons/dioxus.svg" width="48" height="48" alt="Dioxus" />
   <img src="./assets/icons/leptos.svg" width="48" height="48" alt="Leptos" />
   <img src="./assets/icons/tokio.svg" width="48" height="48" alt="Tokio" />
   <img src="./assets/icons/wasm.svg" width="48" height="48" alt="WebAssembly" />
-  <!-- <img src="./assets/icons/go.svg" width="48" height="48" alt="Go" /> -->
+  
 
   <br>
   <img src="./assets/icons/docker.svg" width="48" height="48" alt="Docker" />
